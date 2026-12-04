@@ -81,6 +81,6 @@ We sincerely thank the authors for making their code publicly available.
 
 ## 📋 To Do List
 
-- [x] Release source code
+- [x] Release source code (The core code will be made publicly available upon acceptance.)
 - [x] Provide documentation
 - [x] Release pre-trained models
