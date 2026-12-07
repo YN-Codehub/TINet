@@ -11,7 +11,7 @@ This is the official PyTorch implementation of **TINet**.
 
 ## 📂 Datasets
 
-**Image Dataset.** We construct a new Thangka inpainting dataset, named **TkArt**. To obtain the dataset, please contact us at [ynwang@stumail.nwu.edu.cn](mailto:ynwang@stumail.nwu.edu.cn).
+**Image Dataset.** We construct a new Thangka inpainting dataset, named **TkArt**. If you are interested in obtaining the dataset, please contact us via [email](mailto:ynwang@stumail.nwu.edu.cn).
 
 ## 📦 Pre-trained Models
 
