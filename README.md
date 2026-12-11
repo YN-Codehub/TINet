@@ -17,7 +17,7 @@ This is the official PyTorch implementation of **TINet**.
 
 | Model | Dataset | Download |
 | --- | --- | --- |
-| TINet | TkArt | [Link](https://pan.baidu.com/s/1QlRM1IgAs8P7RB6jbEGH9A) |
+| TINet | TkArt | [Link](https://pan.baidu.com/s/1QlRM1IgAs8P7RB6jbEGH9A?pwd=6j17) |
 
 Once released, download the pre-trained model and place it in the `./ckpts` directory as `checkpoint.pth`.
 
